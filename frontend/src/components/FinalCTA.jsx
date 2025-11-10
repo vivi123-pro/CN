@@ -1,5 +1,4 @@
 import { motion } from 'motion/react';
-import { Button } from './ui/button';
 import { FaArrowRight } from "react-icons/fa6";
 
 export function FinalCTA() {
@@ -37,29 +36,22 @@ export function FinalCTA() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button 
-                  size="lg"
+                <button
                   onClick={scrollToCourses}
-                  className="bg-[#3DDC84] hover:bg-[#32c973] text-[#0C2340] text-lg px-8 group"
+                  className="bg-[#3DDC84] hover:bg-[#32c973] text-[#0C2340] text-lg px-8 py-3 rounded-md font-medium transition-colors group flex items-center gap-2"
                 >
                   View Courses on Promptearn
-                  <FaArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
-                </Button>
+                  <FaArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                </button>
 
-                <Button 
-                  size="lg"
-                  variant="outline"
-                  asChild
-                  className="border-2 border-white text-white hover:bg-white/10"
+                <a
+                  href="https://t.me/your_channel"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="border-2 border-white text-white hover:bg-white/10 px-8 py-3 rounded-md font-medium transition-colors flex items-center justify-center"
                 >
-                  <a 
-                    href="https://t.me/your_channel" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                  >
-                    Contact Mentor
-                  </a>
-                </Button>
+                  Contact Mentor
+                </a>
               </div>
             </div>
           </div>

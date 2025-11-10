@@ -1,7 +1,4 @@
 import { motion } from 'motion/react';
-import { Card, CardContent, CardFooter, CardHeader } from './ui/card';
-import { Button } from './ui/button';
-import { Badge } from './ui/badge';
 import { FaArrowRight } from "react-icons/fa6";
 import { FaRegCheckCircle } from "react-icons/fa";
 
@@ -91,29 +88,29 @@ export function Courses() {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               className="flex"
             >
-              <Card className="flex flex-col w-full border-2 hover:border-[#3DDC84] transition-all duration-300 hover:shadow-xl relative">
+              <div className="flex flex-col w-full border-2 border-gray-200 hover:border-[#3DDC84] transition-all duration-300 hover:shadow-xl rounded-lg bg-white relative">
                 {course.popular && (
                   <div className="absolute -top-3 left-1/2 -translate-x-1/2">
-                    <Badge className="bg-[#3DDC84] text-[#0C2340]">
+                    <span className="bg-[#3DDC84] text-[#0C2340] px-3 py-1 rounded-full text-sm font-medium">
                       Most Popular
-                    </Badge>
+                    </span>
                   </div>
                 )}
-                
-                <CardHeader className="pb-4">
+
+                <div className="pb-4 p-6">
                   <div className={`w-full h-2 bg-gradient-to-r ${course.color} rounded-t-lg mb-4`}></div>
-                  <Badge variant="outline" className="w-fit mb-3">
+                  <span className="border border-gray-300 text-gray-600 px-3 py-1 rounded-full text-sm font-medium mb-3 inline-block">
                     {course.level}
-                  </Badge>
+                  </span>
                   <h3 className="text-xl mb-2 text-[#0C2340]">
                     {course.title}
                   </h3>
                   <p className="text-sm text-gray-600">
                     {course.subtitle}
                   </p>
-                </CardHeader>
+                </div>
 
-                <CardContent className="flex-grow">
+                <div className="flex-grow p-6 pt-0">
                   <div className="mb-6">
                     <p className="text-3xl text-[#0C2340]">
                       {course.price}
@@ -128,25 +125,20 @@ export function Courses() {
                       </li>
                     ))}
                   </ul>
-                </CardContent>
+                </div>
 
-                <CardFooter>
-                  <Button 
-                    className="w-full bg-[#0C2340] hover:bg-[#0C2340]/90 text-white group"
-                    asChild
+                <div className="p-6 pt-0">
+                  <a
+                    href="https://promptearn.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full bg-[#0C2340] hover:bg-[#0C2340]/90 text-white px-4 py-3 rounded-md font-medium transition-colors group flex items-center justify-center gap-2"
                   >
-                    <a 
-                      href="https://promptearn.com" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="flex items-center justify-center gap-2"
-                    >
-                      View on Promptearn
-                      <FaArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                    </a>
-                  </Button>
-                </CardFooter>
-              </Card>
+                    View on Promptearn
+                    <FaArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                  </a>
+                </div>
+              </div>
             </motion.div>
           ))}
         </div>

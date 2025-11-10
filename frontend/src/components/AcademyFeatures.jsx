@@ -1,6 +1,5 @@
 
 import { motion } from 'motion/react';
-import { Card, CardContent } from './ui/card';
 import { HiOutlineBookOpen } from "react-icons/hi2";
 import { TbMessageCircle } from "react-icons/tb";
 import { FaCircleUser } from "react-icons/fa6";
@@ -53,8 +52,8 @@ export function AcademyFeatures() {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
             >
-              <Card className="h-full border-2 border-transparent hover:border-[#3DDC84] transition-all duration-300 hover:shadow-lg">
-                <CardContent className="p-8 text-center">
+              <div className="h-full border-2 border-transparent hover:border-[#3DDC84] transition-all duration-300 hover:shadow-lg rounded-lg bg-white">
+                <div className="p-8 text-center">
                   <div className="w-16 h-16 bg-gradient-to-br from-[#3DDC84] to-[#0C2340] rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
                     <feature.icon className="w-8 h-8 text-white" />
                   </div>
@@ -64,8 +63,8 @@ export function AcademyFeatures() {
                   <p className="text-gray-600 leading-relaxed">
                     {feature.description}
                   </p>
-                </CardContent>
-              </Card>
+                </div>
+              </div>
             </motion.div>
           ))}
         </div>

@@ -1,6 +1,4 @@
 import { motion } from 'motion/react';
-import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar';
-import { Badge } from './ui/badge';
 import { FaCircleUser } from "react-icons/fa6";
 import { SlCalender } from "react-icons/sl";
 import { FiShield } from "react-icons/fi";
@@ -33,13 +31,11 @@ export function AboutMentor() {
             >
               <div className="relative">
                 <div className="absolute -inset-4 bg-gradient-to-r from-[#3DDC84] to-[#0C2340] rounded-full opacity-20 blur-2xl"></div>
-                <Avatar className="w-64 h-64 border-4 border-[#3DDC84] shadow-2xl relative">
-                  <AvatarImage 
-                    src="https://images.unsplash.com/photo-1758685845906-6f705cde4fb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBtZW50b3IlMjB0ZWFjaGVyfGVufDF8fHx8MTc2Mjc1MjQyNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                    alt="Caleb Nwanneka"
-                  />
-                  <AvatarFallback>CN</AvatarFallback>
-                </Avatar>
+                <img
+                  src="https://images.unsplash.com/photo-1758685845906-6f705cde4fb7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBtZW50b3IlMjB0ZWFjaGVyfGVufDF8fHx8MTc2Mjc1MjQyNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                  alt="Caleb Nwanneka"
+                  className="w-64 h-64 border-4 border-[#3DDC84] shadow-2xl relative rounded-full object-cover"
+                />
               </div>
             </motion.div>
 
@@ -50,9 +46,9 @@ export function AboutMentor() {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.3 }}
             >
-              <Badge className="mb-4 bg-[#3DDC84]/10 text-[#0C2340] border-[#3DDC84]/30">
+              <span className="mb-4 bg-[#3DDC84]/10 text-[#0C2340] border border-[#3DDC84]/30 px-3 py-1 rounded-full text-sm font-medium inline-block">
                 Your Mentor
-              </Badge>
+              </span>
               
               <h2 className="text-3xl md:text-4xl mb-4 text-[#0C2340]">
                 Meet Caleb Nwanneka, Your Forex Mentor

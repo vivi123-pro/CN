@@ -1,5 +1,4 @@
 import { motion } from 'motion/react';
-import { Button } from './ui/button';
 import { HiArrowTrendingUp } from "react-icons/hi2";
 
 export function Hero() {
@@ -73,31 +72,23 @@ export function Hero() {
               transition={{ duration: 0.8, delay: 0.5 }}
               className="flex flex-col sm:flex-row gap-4"
             >
-              <Button 
-                size="lg" 
+              <button
                 onClick={scrollToCourses}
-                className="bg-[#3DDC84] hover:bg-[#32c973] text-[#0C2340]"
+                className="bg-[#3DDC84] hover:bg-[#32c973] text-[#0C2340] px-8 py-3 rounded-md font-medium transition-colors"
               >
                 View Courses
-              </Button>
-              <Button 
-                size="lg" 
-                variant="outline"
-                asChild
-                className="border-2 border-white text-white hover:bg-white/10"
+              </button>
+              <a
+                href="https://t.me/your_channel"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border-2 border-white text-white hover:bg-white/10 px-8 py-3 rounded-md font-medium transition-colors flex items-center gap-2"
               >
-                <a 
-                  href="https://t.me/your_channel" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2"
-                >
-                  <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.693-1.653-1.124-2.678-1.8-1.185-.781-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.009-1.252-.242-1.865-.442-.752-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.141.121.098.155.23.171.324.016.094.036.308.02.474z"/>
-                  </svg>
-                  Join Telegram Channel
-                </a>
-              </Button>
+                <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.693-1.653-1.124-2.678-1.8-1.185-.781-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.139-5.062 3.345-.479.329-.913.489-1.302.481-.428-.009-1.252-.242-1.865-.442-.752-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.141.121.098.155.23.171.324.016.094.036.308.02.474z"/>
+                </svg>
+                Join Telegram Channel
+              </a>
             </motion.div>
           </motion.div>
 

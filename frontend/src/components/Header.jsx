@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { Button } from './ui/button';
 import { IoMdMenu } from "react-icons/io";
 import { IoMdClose } from "react-icons/io";
 
@@ -49,19 +48,18 @@ export function Header() {
 
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-4">
-            <Button
-              variant="outline"
+            <button
               onClick={() => scrollToSection('courses')}
-              className="border-[#3DDC84] text-[#0C2340] hover:bg-[#3DDC84] hover:text-white"
+              className="border border-[#3DDC84] text-[#0C2340] hover:bg-[#3DDC84] hover:text-white px-4 py-2 rounded-md font-medium transition-colors"
             >
               View Courses
-            </Button>
-            <Button
+            </button>
+            <button
               onClick={() => scrollToSection('courses')}
-              className="bg-[#3DDC84] hover:bg-[#32c973] text-[#0C2340]"
+              className="bg-[#3DDC84] hover:bg-[#32c973] text-[#0C2340] px-4 py-2 rounded-md font-medium transition-colors"
             >
               Get Started
-            </Button>
+            </button>
           </div>
 
           {/* Mobile menu button */}
@@ -69,7 +67,7 @@ export function Header() {
             className="md:hidden p-2 rounded-md text-gray-600 hover:text-[#0C2340] hover:bg-gray-100"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
-            {isMenuOpen ? <X className="w-6 h-6" /> : <IoMdMenu className="w-6 h-6" />}
+            {isMenuOpen ? <IoMdClose className="w-6 h-6" /> : <IoMdMenu className="w-6 h-6" />}
           </button>
         </div>
 
@@ -87,19 +85,18 @@ export function Header() {
                 </button>
               ))}
               <div className="flex flex-col gap-3 pt-4 border-t border-gray-200">
-                <Button
-                  variant="outline"
+                <button
                   onClick={() => scrollToSection('courses')}
-                  className="w-full border-[#3DDC84] text-[#0C2340] hover:bg-[#3DDC84] hover:text-white"
+                  className="w-full border border-[#3DDC84] text-[#0C2340] hover:bg-[#3DDC84] hover:text-white px-4 py-2 rounded-md font-medium transition-colors"
                 >
                   View Courses
-                </Button>
-                <Button
+                </button>
+                <button
                   onClick={() => scrollToSection('courses')}
-                  className="w-full bg-[#3DDC84] hover:bg-[#32c973] text-[#0C2340]"
+                  className="w-full bg-[#3DDC84] hover:bg-[#32c973] text-[#0C2340] px-4 py-2 rounded-md font-medium transition-colors"
                 >
                   Get Started
-                </Button>
+                </button>
               </div>
             </nav>
           </div>
